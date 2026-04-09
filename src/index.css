@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Clash Display", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ink: #0a0f1e;
+  --color-ink-light: #111827;
+  --color-surface: #f7f8fc;
+  --color-teal-brand: #00d4aa;
+  --color-teal-dark: #00b892;
+  --color-navy-brand: #0d2137;
+  --color-navy-light: #1a3a5c;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* Clash Display Fallback */
+@font-face {
+  font-family: 'Clash Display';
+  src: url('https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap');
+}
+
+body {
+  @apply bg-surface text-ink font-sans antialiased;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.btn-primary {
+  @apply bg-teal-brand hover:bg-teal-dark text-ink font-semibold px-6 py-3 rounded-xl transition-all active:scale-95;
+}
+
+.btn-outline {
+  @apply bg-transparent border-2 border-ink/10 hover:border-ink/20 text-ink font-semibold px-6 py-3 rounded-xl transition-all;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 bg-white border-2 border-ink/5 rounded-xl focus:border-teal-brand outline-none transition-all;
+}
+
+.card {
+  @apply bg-white border border-ink/5 rounded-2xl shadow-sm hover:shadow-md transition-all;
+}
